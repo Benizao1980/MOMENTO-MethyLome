@@ -15,6 +15,10 @@ MOMENTO deliberately does **not** aim to replace raw-signal methylation callers.
 
 The name is a subtle nod to *Memento*: bacterial methylation can encode a molecular state or "memory", while the software reconstructs that state across populations.
 
+## Start here
+
+MOMENTO is under active development. See the [first working importer](#first-working-importer-pacbio) for the implemented interface, the [CLI roadmap](#cli-roadmap) for planned work, and the [data policy](#data-policy) before using research inputs.
+
 ## Design principles
 
 1. **Species agnostic** — no organism-specific assumptions in the core package.
